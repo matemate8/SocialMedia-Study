@@ -21,7 +21,3 @@ if __name__ == "__main__": #для проверки так пишется
         f = Profile("dimaMust", "123qwe123qwe", age = 34)
 
 
-print(d)
-print(f)
-print(d)
-print(f)
