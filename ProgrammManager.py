@@ -47,6 +47,10 @@ class ProgrammManager:
              print("-" * 15)
              break
 
+    def remove(self, login):
+           self.list_profile= list(filter(lambda x: x._login != login,self.list_profile))
+        
+
 if __name__ == "__main__":
 
     p = ProgrammManager("admin")
