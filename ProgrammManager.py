@@ -61,4 +61,8 @@ if __name__ == "__main__":
 
     p.Show_profils()
 
+    def remove(self, login):
+        if not self.is_active:
+            print(f"профиль {self.login} удален уже")
+            return False
     
