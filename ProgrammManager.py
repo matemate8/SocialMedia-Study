@@ -47,6 +47,9 @@ class ProgrammManager:
              print("-" * 15)
              break
 
+    def get_count(self):
+        return len(self.list_profile)
+    
 if __name__ == "__main__":
 
     p = ProgrammManager("admin")
