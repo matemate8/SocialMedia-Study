@@ -54,6 +54,9 @@ if __name__ == "__main__":
     p.Add()
     p.Add()
     p.Add()
+    p.Add()
+    p.Add()
+    p.Add()
 
     p.Show_profils()
 
